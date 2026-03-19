@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.34114.132
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "RobotControl", "RobotControl.vcxproj", "{CE72F694-73C0-4AE9-84E5-92B4F1FF8143}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CE72F694-73C0-4AE9-84E5-92B4F1FF8143}.Debug|x64.ActiveCfg = Debug|x64
+		{CE72F694-73C0-4AE9-84E5-92B4F1FF8143}.Debug|x64.Build.0 = Debug|x64
+		{CE72F694-73C0-4AE9-84E5-92B4F1FF8143}.Debug|x86.ActiveCfg = Debug|Win32
+		{CE72F694-73C0-4AE9-84E5-92B4F1FF8143}.Debug|x86.Build.0 = Debug|Win32
+		{CE72F694-73C0-4AE9-84E5-92B4F1FF8143}.Release|x64.ActiveCfg = Release|x64
+		{CE72F694-73C0-4AE9-84E5-92B4F1FF8143}.Release|x64.Build.0 = Release|x64
+		{CE72F694-73C0-4AE9-84E5-92B4F1FF8143}.Release|x86.ActiveCfg = Release|Win32
+		{CE72F694-73C0-4AE9-84E5-92B4F1FF8143}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {74D4CA42-98C4-4FBA-9190-2F4A366E02D0}
+	EndGlobalSection
+EndGlobal

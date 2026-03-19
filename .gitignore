@@ -1,0 +1,12 @@
+.vs/
+Debug/
+x64/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.obj
+*.ipch
+*.pdb
+*.ilk
+*.log
